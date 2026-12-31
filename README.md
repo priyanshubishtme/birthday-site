@@ -2,6 +2,10 @@
 
 A gated, personalized birthday website that auto-unlocks at **September 15, 2026 at midnight IST**. Before that, visitors see a beautiful countdown lock screen. After, the full celebration unfolds — photos, a heartfelt letter, gifts, music, and wishes.
 
+**Where to start**
+
+Preview the timed reveal locally. Replace personal messages, photos, music and dates before sharing your own version. A browser-side reveal cannot protect confidential content.
+
 Built with zero dependencies — just HTML, CSS, and vanilla JavaScript.
 
 ![Lock Screen → Unlocked Site]
@@ -163,3 +167,7 @@ Double-click `index.html` — it works offline (fonts need initial internet load
 ## 🙏 Credits
 
 Made with ❤️ by a friend who cares.
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
